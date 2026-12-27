@@ -249,6 +249,9 @@ h1, h2, h3, h4, h5, h6 { margin-top: 0; color: var(--text); }
 .post-content a { color: var(--text); text-decoration: underline; }
 .post-content hr { height: 1px; margin: 3.5rem 0; border: 0; background: var(--line); }
 .post-content img { margin: 2.5rem auto; border: 1px solid var(--line); background: #fff; }
+.post-content figure img { margin: 0 auto; }
+.post-content figure:has(> img) { margin: 2.5rem 0; }
+.post-content figcaption { margin-top: .75rem; color: var(--muted); font-size: .875rem; text-align: center; }
 .post-content blockquote { margin: 2.5rem 0; padding: .2rem 0 .2rem 1.3rem; border-left: 1px solid var(--line-strong); color: #b2b2b0; }
 .post-content blockquote p { margin: .5rem 0; }
 .post-content table { display: block; width: 100%; margin: 2rem 0; overflow-x: auto; border-collapse: collapse; font-size: .82rem; }
